@@ -1,0 +1,34 @@
+{
+  "_note": "Guest-provided photographs stored in frontend/public/images/guest/. Optimized -opt.jpg versions are used across the site for fast loading; originals are kept alongside them.",
+  "hero": "/images/guest/c6d07922-0b22-49d5-b83d-9ac61f174cc7-opt.jpg",
+  "about": "/images/guest/f330da7e-7e39-4cce-844b-3c10cda19931-opt.jpg",
+  "cta": "/images/guest/IMG_3911-opt.jpg",
+  "rooms": [
+    "/images/guest/IMG_3906-opt.jpg",
+    "/images/guest/IMG_3908-opt.jpg",
+    "/images/guest/IMG_3912-opt.jpg",
+    "/images/guest/IMG_3916-opt.jpg"
+  ],
+  "services": [
+    "/images/guest/IMG_3906-opt.jpg",
+    "/images/guest/IMG_3908-opt.jpg",
+    "/images/guest/IMG_3911-opt.jpg",
+    "/images/guest/IMG_3912-opt.jpg",
+    "/images/guest/IMG_3916-opt.jpg",
+    "/images/guest/IMG_3904-opt.jpg"
+  ],
+  "gallery": [
+    { "url": "/images/guest/c6d07922-0b22-49d5-b83d-9ac61f174cc7-opt.jpg", "caption": "Aloys Garden House exterior", "category": "Gardens" },
+    { "url": "/images/guest/f330da7e-7e39-4cce-844b-3c10cda19931-opt.jpg", "caption": "A warm welcome", "category": "Gardens" },
+    { "url": "/images/guest/IMG_3906-opt.jpg", "caption": "Guest bedroom", "category": "Bedrooms" },
+    { "url": "/images/guest/IMG_3908-opt.jpg", "caption": "Interior details", "category": "Interiors" },
+    { "url": "/images/guest/IMG_3911-opt.jpg", "caption": "Outdoor seating", "category": "Outdoor seating" },
+    { "url": "/images/guest/IMG_3912-opt.jpg", "caption": "House interior", "category": "Interiors" },
+    { "url": "/images/guest/IMG_3916-opt.jpg", "caption": "Garden surroundings", "category": "Gardens" },
+    { "url": "/images/guest/IMG_3904-opt.jpg", "caption": "Maison de Passage", "category": "Interiors" },
+    { "url": "/images/guest/IMG_3906-opt.jpg", "caption": "Restful corner", "category": "Bedrooms" },
+    { "url": "/images/guest/IMG_3911-opt.jpg", "caption": "Terrace and grounds", "category": "Outdoor seating" },
+    { "url": "/images/guest/IMG_3912-opt.jpg", "caption": "Welcome space", "category": "Interiors" },
+    { "url": "/images/guest/IMG_3908-opt.jpg", "caption": "A moment of calm", "category": "Interiors" }
+  ]
+}

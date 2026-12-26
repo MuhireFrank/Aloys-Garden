@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aloys-garden-house.vercel.app/sitemap.xml

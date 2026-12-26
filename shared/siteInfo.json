@@ -1,0 +1,23 @@
+{
+  "address": "Gasenyi, Bujumbura, Burundi",
+  "roomOffers": [
+    {
+      "id": "one-bedroom",
+      "name": "One Bedroom Room",
+      "price": 10,
+      "capacity": 2,
+      "description": "A comfortable one-bedroom room with a private bathroom and a calm garden setting. $10 per night.",
+      "amenities": ["One bedroom", "Private bathroom", "Garden view", "Wi-Fi"],
+      "images": ["/images/guest/IMG_3906-opt.jpg", "/images/guest/IMG_3908-opt.jpg"]
+    },
+    {
+      "id": "two-bedroom",
+      "name": "Two Bedroom Room",
+      "price": 20,
+      "capacity": 4,
+      "description": "A spacious two-bedroom room for families or small groups, with room to relax. $20 per night.",
+      "amenities": ["Two bedrooms", "Private bathroom", "Garden access", "Wi-Fi", "Sitting area"],
+      "images": ["/images/guest/IMG_3912-opt.jpg", "/images/guest/IMG_3916-opt.jpg", "/images/guest/IMG_3911-opt.jpg"]
+    }
+  ]
+}
